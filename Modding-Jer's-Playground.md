@@ -16,7 +16,7 @@ In the Reminder.html it has a template,go in there and copy
   <div class="card-emoji">🎲</div>  <!-- Change the emoji to fit your game -->
   <h2>New Game Title</h2>
   <p class="tags">#tag1 #tag2</p>
-</a>
+</a>```
 
 
 ## Make a pull request,For a chance for your game be added! 
