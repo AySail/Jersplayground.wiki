@@ -9,7 +9,7 @@ GETTING LIVE SERVER (Optional, but recommended)
 To do this make sure to open the Jer's playground Folder,after you can make a new game by making a new .html file or edit one the games,do as many tweaks as you want
 
 
-### Adding New games" it to homepage
+### Adding New games it to homepage
 In the Reminder.html it has a template,go in there and copy 
 ```html
 <a href="games/newgame.html" class="game-card" data-tags="tag1 tag2">
