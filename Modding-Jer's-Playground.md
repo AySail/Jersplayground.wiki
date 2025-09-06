@@ -18,5 +18,5 @@ In the Reminder.html it has a template,go in there and copy
   <p class="tags">#tag1 #tag2</p>
 </a>```
 
-
-## Make a pull request,For a chance for your game be added! 
+ 
+<!-- Make a pull request,For a chance for your game be added! -->
