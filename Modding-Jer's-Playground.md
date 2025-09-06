@@ -10,11 +10,13 @@ To do this make sure to open the Jer's playground Folder,after you can make a ne
 
 
 ### Adding New games" it to homepage
-In the Reminder.html it has a template,go in there and copy "
+In the Reminder.html it has a template,go in there and copy 
+```html
 <a href="games/newgame.html" class="game-card" data-tags="tag1 tag2">
   <div class="card-emoji">🎲</div>  <!-- Change the emoji to fit your game -->
   <h2>New Game Title</h2>
   <p class="tags">#tag1 #tag2</p>
-</a>" to homepage..
+</a>
 
-## Make a pull request,For a chance for your game be added!
+
+## Make a pull request,For a chance for your game be added! 
